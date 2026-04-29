@@ -1,128 +1,69 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy - Translator Keyboard</title>
-  <link rel="stylesheet" href="../assets/styles.css">
-</head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacy Policy - OneBoard</title><link rel="stylesheet" href="/assets/styles.css"></head>
 <body>
+<header><h1>OneBoard</h1><nav><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Use</a><a href="/faq">FAQ</a><a href="/support">Support</a></nav></header>
 
-<header class="site-header">
-  <div class="header-inner">
-    <a href="../" class="site-title">Translator Keyboard</a>
-    <nav class="site-nav" aria-label="Main navigation">
-      <a href="../faq/">FAQ</a>
-      <a href="../privacy/">Privacy</a>
-      <a href="../terms/">Terms</a>
-      <a href="../privacy-choices/">Privacy Choices</a>
-    </nav>
-  </div>
-</header>
+<h2>Privacy Policy</h2>
+<p class="updated">Last updated: April 29, 2026</p>
 
-<main class="content">
-  <h1>Privacy Policy</h1>
-  <p class="effective-date">Effective date: April 8, 2026</p>
+<h3>About OneBoard</h3>
+<p>OneBoard is an iOS custom keyboard application that provides typing, AI-powered translation, grammar correction, AI writing assistance, chat reply generation, voice dictation, and other productivity features.</p>
 
-  <p>This Privacy Policy describes how Translator Keyboard ("we", "us", or "our") collects, uses, and shares information when you use our iOS keyboard extension and its companion app (collectively, the "App"). By using the App, you agree to the practices described in this policy.</p>
+<h3>Keyboard Input</h3>
+<p>Basic keyboard typing is processed locally on your device. OneBoard does not send every keystroke to external servers. However, when you explicitly use network-based features such as AI translation, AI correction, AI writing/compose, or chat reply generation, the text you have entered or selected, along with your chosen language and feature options, is transmitted to our backend service for processing.</p>
 
-  <h2>1. App Architecture</h2>
-  <p>Translator Keyboard consists of two components:</p>
-  <ul>
-    <li><strong>Containing App:</strong> The main application you download from the App Store. It provides onboarding, settings, subscription management, and the Privacy Dashboard.</li>
-    <li><strong>Keyboard Extension:</strong> A custom keyboard that runs within other apps. The keyboard extension operates in a sandboxed environment with limited memory and only communicates with external services when you explicitly trigger a feature (such as translation or AI assistance).</li>
-  </ul>
-  <p>These two components share data through a secure App Group container on your device.</p>
+<h3>Full Access</h3>
+<p>OneBoard requests Full Access (Open Access) to enable the following features:</p>
+<ul>
+<li>Network-based AI translation and grammar correction</li>
+<li>AI writing and chat reply generation</li>
+<li>Shared settings and subscription state between the app and keyboard</li>
+<li>Clipboard-related features when you explicitly initiate or enable them</li>
+<li>Voice dictation</li>
+</ul>
+<p>iOS may restrict third-party keyboards in password fields, credit card fields, and other secure text input areas.</p>
 
-  <h2>2. Full Access</h2>
-  <p>iOS requires that third-party keyboard extensions receive "Full Access" permission to perform network requests. When you enable Full Access for Translator Keyboard:</p>
-  <ul>
-    <li>The keyboard extension can send text to translation and AI services when you explicitly request it.</li>
-    <li>The keyboard extension can access the device microphone for voice dictation.</li>
-    <li>The keyboard extension can display rewarded ads if you opt in.</li>
-  </ul>
-  <p><strong>We do not passively monitor, log, or transmit your keystrokes.</strong> Text is only sent to external services when you explicitly initiate a translation, AI writing action, or voice dictation.</p>
+<h3>Data Transmitted to Servers</h3>
+<p>When you use AI-powered features, the following data may be sent to our backend:</p>
+<ul>
+<li>The text you entered or selected for translation, correction, or AI writing</li>
+<li>Source and target language selections</li>
+<li>Feature options (e.g., tone, style)</li>
+<li>A device identifier for rate limiting and entitlement verification</li>
+</ul>
+<p>We do not send your typing data to servers when you are simply typing without using an AI feature.</p>
 
-  <h2>3. AI Features and Text Processing</h2>
-  <p>Translator Keyboard offers AI-powered translation and writing assistance. When you use these features:</p>
-  <ul>
-    <li>The text you submit is sent to third-party AI service providers for processing.</li>
-    <li>We transmit only the text necessary to fulfill your request.</li>
-    <li>We do not store the content of your translations or AI requests on our servers after processing is complete.</li>
-    <li>Third-party AI providers may process your text in accordance with their own privacy policies and data retention practices.</li>
-  </ul>
-  <p>AI-generated content is provided as-is and may not always be accurate. You are responsible for reviewing any output before using it.</p>
+<h3>Clipboard</h3>
+<p>Clipboard history, when enabled, is stored locally on your device within the app's shared container. Clipboard contents are not transmitted to external servers.</p>
 
-  <h2>4. Voice Dictation and Speech Processing</h2>
-  <p>Translator Keyboard includes a voice dictation feature that converts spoken words to text:</p>
-  <ul>
-    <li>Voice dictation requires Full Access and microphone permission.</li>
-    <li>Audio data is processed by Apple&rsquo;s on-device or cloud-based speech recognition services, depending on your device and iOS version.</li>
-    <li>We do not record, store, or transmit raw audio data to our own servers.</li>
-    <li>Speech recognition accuracy depends on device capabilities, language, and environmental conditions.</li>
-  </ul>
+<h3>Voice Dictation</h3>
+<p>When you use the voice dictation feature, OneBoard accesses your device's microphone and speech recognition capabilities. Audio data is processed by the on-device or Apple speech recognition framework.</p>
 
-  <h2>5. Subscriptions and Billing</h2>
-  <p>Translator Keyboard offers optional subscription plans through Apple&rsquo;s in-app purchase system:</p>
-  <ul>
-    <li>All payment processing is handled by Apple. We do not collect, process, or store your payment information (credit card numbers, billing addresses, etc.).</li>
-    <li>We receive a transaction receipt from Apple that confirms your subscription status. This receipt does not contain your financial details.</li>
-    <li>Subscription management (renewals, cancellations) is handled through your Apple ID account settings.</li>
-  </ul>
+<h3>Advertising</h3>
+<p>OneBoard may display ads using third-party advertising SDKs. These SDKs may collect data as described in their own privacy policies. You may be asked for App Tracking Transparency (ATT) consent, which affects whether personalized ads are shown.</p>
 
-  <h2>6. Rewarded Ads</h2>
-  <p>If you do not have an active subscription, you may choose to watch rewarded video ads to earn bonus access to premium features. Rewarded ads are provided by Google AdMob.</p>
-  <ul>
-    <li>Ads are only shown when you explicitly choose to watch them. We never display ads without your consent.</li>
-    <li>When you watch a rewarded ad, Google AdMob may collect certain information including your device advertising identifier (IDFA), IP address, and general device information.</li>
-    <li>Google AdMob uses this data to serve ads and measure ad performance, in accordance with <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google&rsquo;s Privacy Policy</a>.</li>
-    <li>You can manage your ad personalization preferences through the in-app Privacy Dashboard (see <a href="../privacy-choices/">Privacy Choices</a>).</li>
-    <li>On iOS 14.5 and later, we request your permission through Apple&rsquo;s App Tracking Transparency (ATT) framework before allowing any tracking-related data collection by ad providers.</li>
-  </ul>
+<h3>Purchases and Subscriptions</h3>
+<p>In-app purchases and subscriptions are processed by Apple through the App Store. OneBoard stores your purchase entitlement and subscription tier locally to provide the appropriate level of service.</p>
 
-  <h2>7. Service Providers and Third-Party SDKs</h2>
-  <p>We use the following third-party services:</p>
-  <ul>
-    <li><strong>Google AdMob:</strong> Serves rewarded video ads. May collect device identifiers, IP address, and interaction data for ad delivery and measurement. <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.</li>
-    <li><strong>AI/Translation Service Providers:</strong> Process text you submit for translation and AI writing features. Text is transmitted securely and is not retained after processing.</li>
-    <li><strong>Apple:</strong> Handles in-app purchases, speech recognition, and App Store distribution.</li>
-  </ul>
-  <p>We do not sell your personal information to third parties.</p>
+<h3>Device Identifier</h3>
+<p>OneBoard may use a device identifier for API authentication, rate limiting, and entitlement verification. This identifier is not used for cross-app tracking.</p>
 
-  <h2>8. Data We Collect</h2>
-  <p>We collect minimal data necessary to operate the App:</p>
-  <ul>
-    <li><strong>Usage data:</strong> Basic, anonymized usage statistics such as feature usage counts to improve the App. This data is not linked to your identity.</li>
-    <li><strong>Subscription status:</strong> Stored locally on your device via Apple transaction receipts.</li>
-    <li><strong>User preferences:</strong> Your app settings and privacy choices, stored locally on your device.</li>
-  </ul>
-  <p>We do not collect names, email addresses, or account information unless you contact us directly for support.</p>
+<h3>Data Retention</h3>
+<p>Locally stored data (settings, clipboard history, saved phrases, quick notes) remains on your device and shared app container. For data processed by our backend, please contact us for specific retention details or deletion requests.</p>
 
-  <h2>9. User Choices</h2>
-  <p>You have control over your data and privacy:</p>
-  <ul>
-    <li><strong>Full Access:</strong> You can revoke Full Access at any time in iOS Settings. Without it, the keyboard operates as a basic input tool with no network access.</li>
-    <li><strong>Ad Privacy:</strong> Manage your ad personalization preferences in the app via <strong>Settings &gt; Privacy Dashboard &gt; Manage Ad Privacy Choices</strong>.</li>
-    <li><strong>App Tracking Transparency:</strong> On iOS 14.5+, you can deny tracking permission when prompted, or change it later in <strong>Settings &gt; Privacy &amp; Security &gt; Tracking</strong>.</li>
-    <li><strong>Microphone:</strong> You can revoke microphone access at any time in iOS Settings.</li>
-    <li><strong>Delete App Data:</strong> Uninstalling the App removes all locally stored data.</li>
-  </ul>
+<h3>Children</h3>
+<p>OneBoard is not directed at children under 13. We do not knowingly collect personal information from children.</p>
 
-  <h2>10. Children&rsquo;s Privacy</h2>
-  <p>Translator Keyboard is not directed at children under the age of 13. We do not knowingly collect personal information from children. If you believe a child has provided us with personal data, please contact us so we can take appropriate action.</p>
+<h3>International Users</h3>
+<p>OneBoard is available globally. Data processed through our backend may be handled in regions where our service providers operate.</p>
 
-  <h2>11. Changes to This Policy</h2>
-  <p>We may update this Privacy Policy from time to time. When we make changes, we will update the effective date at the top of this page. We encourage you to review this policy periodically.</p>
+<h3>Changes</h3>
+<p>We may update this Privacy Policy from time to time. The updated version will be indicated by the "Last updated" date at the top of this page.</p>
 
-  <h2>12. Contact Us</h2>
-  <p>If you have questions or concerns about this Privacy Policy, please contact us:</p>
-  <p><strong>Email:</strong> <a href="mailto:translatorkeyboard.help@gmail.com">translatorkeyboard.help@gmail.com</a></p>
-  <!-- [REVIEW REQUIRED] Consider adding a physical mailing address if required by applicable privacy laws (e.g., GDPR, CCPA). -->
-</main>
+<h3>Contact</h3>
+<p>If you have questions about this Privacy Policy or wish to request data deletion, contact us at <a href="mailto:infoscalibrew@gmail.com">infoscalibrew@gmail.com</a>.</p>
 
-<footer class="site-footer">
-  <p>&copy; 2026 Translator Keyboard. All rights reserved.</p>
-</footer>
-
+<footer>&copy; 2026 OneBoard. All rights reserved.</footer>
 </body>
 </html>

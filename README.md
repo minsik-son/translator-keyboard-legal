@@ -1,14 +1,37 @@
-# Translator Keyboard - Legal & Support Site
+# OneBoard Legal & Support Site
 
-Static GitHub Pages site for Translator Keyboard's legal documents and support resources.
-
-**Live URL:** https://minsik-son.github.io/translator-keyboard-legal/
+Static site for OneBoard iOS keyboard app legal pages.
 
 ## Pages
 
-- **Home** - Support landing page
-- **FAQ** - Frequently asked questions
-- **Privacy Policy** - Privacy policy
-- **Terms of Use** - Terms of use
-- **Privacy Choices** - Ad privacy and data preference management
-- **404** - Custom error page
+- `/privacy` — Privacy Policy
+- `/terms` — Terms of Use
+- `/faq` — FAQ
+- `/support` — Support & Contact
+
+## Deploy to Vercel
+
+```bash
+cd OneBoardLegalSite
+vercel
+```
+
+Or connect the `OneBoardLegalSite/` directory to Vercel via GitHub integration.
+
+## Local Preview
+
+```bash
+cd OneBoardLegalSite
+python3 -m http.server 8001
+# Open http://127.0.0.1:8001
+```
+
+## Support email
+
+Current support email: `infoscalibrew@gmail.com` (temporary; can be replaced with a custom domain/email later).
+
+## TODO before App Store submission
+
+- [ ] Verify `infoscalibrew@gmail.com` actually receives mail before App Store submission
+- [ ] Verify all four routes return HTTP 200 on the deployed Vercel URL
+- [ ] Confirm Privacy Policy accurately reflects current app data practices
